@@ -58,7 +58,7 @@ I enjoy working with multidisciplinary teams, solving engineering challenges, an
 
 ### Web Technologies
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,javascript,typescript"/>
+  <img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react,nextjs"/>
 </p>
 
 ---
@@ -74,7 +74,7 @@ Working on a modular unmanned ground vehicle featuring:
 - Autonomous navigation and target detection.
 - Robotic manipulation and object retrieval.
 
-### 🌊 MATE ROV 2027
+### 🌊 MATE ROV 2026
 Contributing to the development of an underwater remotely operated vehicle, with multidisciplinary engineering covering:
 - Embedded control systems.
 - Electronics and hardware integration.
