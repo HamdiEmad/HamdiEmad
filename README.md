@@ -120,12 +120,11 @@ Exploring autonomous navigation concepts, including:
 ## 📊 GitHub Statistics
 
 <div align="center">
-  <!-- GitHub Profile Stats -->
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=HamdiEmad&show_icons=true&theme=chartreuse-dark&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <!-- Top Languages -->
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HamdiEmad&layout=compact&theme=chartreuse-dark&hide_border=true&langs_count=8" alt="Top Languages" />
-  <!-- GitHub Streak -->
-  <img width="70%" src="https://streak-stats.demolab.com?user=HamdiEmad&theme=chartreuse-dark&hide_border=true" alt="GitHub Streak" />
+
+![](https://github-readme-streak-stats.herokuapp.com/?user=HamdiEmad&theme=chartreuse-dark&hide_border=true)<br/>
+![](https://github-readme-stats.vercel.app/api?username=HamdiEmad&theme=chartreuse-dark&hide_border=true&include_all_commits=true&count_private=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=HamdiEmad&theme=chartreuse-dark&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
+
 </div>
 
 ---
