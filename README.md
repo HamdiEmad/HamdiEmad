@@ -15,16 +15,19 @@
 <br>
 
 <div align="center">
-  <h2>Socials</h2>
+  <h2>Contact</h2>
 </div>
 
 <div align="center" >
-  <a href="https://discord.gg/hamdiemad." margin-right="10px">
+  <a href="https://discord.com/users/621821685158641704">
     <img src="https://skillicons.dev/icons?i=discord" />
-  </a>
+</a>
   <a href="https://linkedin.com/in/hamdi-algohary-9962b5335/">
     <img src="https://skillicons.dev/icons?i=linkedin" />
   </a>
+  <a href="mailto:your.hamdyemadelgohary04@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" />
+</a>
 </div>
 
 
@@ -48,7 +51,7 @@
 
 <div align="center" >
   
-  <a href="https://skillicons.dev/icons?i=git,github,arduino,vscode,eclipse,idea,clion,windows,vim,ubuntu,matlab,linux,">
+  <a href="https://skillicons.dev/icons?i=git,github,arduino,vscode,eclipse,idea,clion,windows,vim,ubuntu,matlab,linux,react">
     <img src="https://skillicons.dev/icons?i=git,github,arduino,vscode,idea,eclipse,clion,windows,vim,ubuntu,matlab,linux," />
   </a>
 </div>
