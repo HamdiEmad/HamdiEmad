@@ -16,7 +16,7 @@ I enjoy working with multidisciplinary teams, solving engineering challenges, an
 - 🤖 Interested in **Robotics, Embedded Systems, and Autonomous Systems**.
 - 🔌 Working with microcontrollers, sensors, communication protocols, and motor control.
 - 🔧 Interested in PCB Design, Circuit Simulation, PLC Programming, and Industrial Automation.
-- 👨‍💻 Lead of **Team Penguins** – Robotics & UGV Development.
+- 👨‍💻 Lead of **Team Penguins** – Robotics, UMV and UGV Development.
 - 🌐 IEEE member.
 - 🎯 Aspiring Robotics & Embedded Systems Engineer.
 
